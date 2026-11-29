@@ -301,6 +301,13 @@
       "tag": "🗺️ Exploration",
       "completed": true,
       "createdAt": 1795193181927
+    },
+    {
+      "id": "mx2ddkhcd9reb",
+      "text": "Cad pass aut",
+      "tag": "🗺️ Exploration",
+      "completed": false,
+      "createdAt": 1795988827633
     }
   ],
   "categoryConfig": {
@@ -380,7 +387,7 @@
     }
   },
   "meta": {
-    "lastModified": 1795799482650,
+    "lastModified": 1795988827634,
     "version": 2
   }
 }
