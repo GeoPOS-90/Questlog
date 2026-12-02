@@ -153,6 +153,13 @@
       "tag": "🥩 Proteins",
       "completed": false,
       "createdAt": 1796223198198
+    },
+    {
+      "id": "mx68yyt0u893k",
+      "text": "Octopus",
+      "tag": "🥩 Proteins",
+      "completed": false,
+      "createdAt": 1796223292596
     }
   ],
   "supplies": [
@@ -394,7 +401,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796223248366,
+    "lastModified": 1796223292596,
     "version": 2
   }
 }
