@@ -146,6 +146,13 @@
       "tag": "🍞 Grains",
       "completed": false,
       "createdAt": 1795614178459
+    },
+    {
+      "id": "mx68wxyuwhomf",
+      "text": "Shrimp",
+      "tag": "🥩 Proteins",
+      "completed": false,
+      "createdAt": 1796223198198
     }
   ],
   "supplies": [
@@ -387,7 +394,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796223128596,
+    "lastModified": 1796223198198,
     "version": 2
   }
 }
