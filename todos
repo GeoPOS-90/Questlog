@@ -144,7 +144,7 @@
       "id": "mww6bjbtidkht",
       "text": "Oatmeal",
       "tag": "🍞 Grains",
-      "completed": false,
+      "completed": true,
       "createdAt": 1795614178459
     },
     {
@@ -394,7 +394,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796223198198,
+    "lastModified": 1796223216611,
     "version": 2
   }
 }
