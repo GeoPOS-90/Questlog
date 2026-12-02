@@ -39,7 +39,7 @@
       "id": "mw8bmv5avmv1j",
       "text": "Yogurt",
       "tag": "🧀 Dairy",
-      "completed": true,
+      "completed": false,
       "createdAt": 1794171916848
     },
     {
@@ -394,7 +394,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796223224648,
+    "lastModified": 1796223226751,
     "version": 2
   }
 }
