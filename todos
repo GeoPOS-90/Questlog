@@ -4,7 +4,7 @@
       "id": "mvgsaulqo902k",
       "text": "Salad",
       "tag": "🥬 Vegetables",
-      "completed": true,
+      "completed": false,
       "createdAt": 1792506856814
     },
     {
@@ -394,7 +394,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796223216611,
+    "lastModified": 1796223219529,
     "version": 2
   }
 }
