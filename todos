@@ -32,7 +32,7 @@
       "id": "mw8b4smpyahyz",
       "text": "Bananas",
       "tag": "🍎 Fruits",
-      "completed": true,
+      "completed": false,
       "createdAt": 1794171073777
     },
     {
@@ -394,7 +394,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796223223221,
+    "lastModified": 1796223224648,
     "version": 2
   }
 }
