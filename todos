@@ -39,7 +39,7 @@
       "id": "mw8bmv5avmv1j",
       "text": "Yogurt",
       "tag": "🧀 Dairy",
-      "completed": false,
+      "completed": true,
       "createdAt": 1794171916848
     },
     {
@@ -109,7 +109,7 @@
       "id": "mwflmxgvrkav3",
       "text": "Carrots",
       "tag": "🥬 Vegetables",
-      "completed": true,
+      "completed": false,
       "createdAt": 1794611979249
     },
     {
@@ -394,7 +394,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796223234882,
+    "lastModified": 1796223248366,
     "version": 2
   }
 }
