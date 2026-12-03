@@ -220,6 +220,13 @@
       "tag": "Loot",
       "completed": false,
       "createdAt": 1795799482650
+    },
+    {
+      "id": "mx6xzacvsa1oe",
+      "text": "Copper Ignot",
+      "tag": "Loot",
+      "completed": false,
+      "createdAt": 1796265297969
     }
   ],
   "mainquest": [
@@ -408,7 +415,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796264708515,
+    "lastModified": 1796265297969,
     "version": 2
   }
 }
