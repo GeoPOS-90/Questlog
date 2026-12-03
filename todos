@@ -109,7 +109,7 @@
       "id": "mwflmxgvrkav3",
       "text": "Carrots",
       "tag": "🥬 Vegetables",
-      "completed": false,
+      "completed": true,
       "createdAt": 1794611979249
     },
     {
@@ -408,7 +408,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796264702179,
+    "lastModified": 1796264704980,
     "version": 2
   }
 }
