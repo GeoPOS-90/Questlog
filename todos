@@ -81,7 +81,7 @@
       "id": "mwfknca94kh27",
       "text": "Butternut squash",
       "tag": "🥬 Vegetables",
-      "completed": false,
+      "completed": true,
       "createdAt": 1794610318833
     },
     {
@@ -408,7 +408,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796264700495,
+    "lastModified": 1796264702179,
     "version": 2
   }
 }
