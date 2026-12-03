@@ -60,7 +60,7 @@
       "id": "mwfkme0vsyt1t",
       "text": "Mushroom",
       "tag": "🥬 Vegetables",
-      "completed": false,
+      "completed": true,
       "createdAt": 1794610274431
     },
     {
@@ -408,7 +408,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796264691841,
+    "lastModified": 1796264697018,
     "version": 2
   }
 }
