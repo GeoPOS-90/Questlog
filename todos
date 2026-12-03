@@ -74,7 +74,7 @@
       "id": "mwfkmxp6639ng",
       "text": "Onions",
       "tag": "🥬 Vegetables",
-      "completed": false,
+      "completed": true,
       "createdAt": 1794610299930
     },
     {
@@ -408,7 +408,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796264697018,
+    "lastModified": 1796264700495,
     "version": 2
   }
 }
