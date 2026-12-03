@@ -151,7 +151,7 @@
       "id": "mx68wxyuwhomf",
       "text": "Shrimp",
       "tag": "🥩 Proteins",
-      "completed": false,
+      "completed": true,
       "createdAt": 1796223198198
     },
     {
@@ -408,7 +408,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796264684398,
+    "lastModified": 1796264691841,
     "version": 2
   }
 }
