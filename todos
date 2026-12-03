@@ -322,6 +322,13 @@
       "tag": "🗺️ Exploration",
       "completed": false,
       "createdAt": 1795988827633
+    },
+    {
+      "id": "mx6xm4x9lon3w",
+      "text": "Sylvania 9005 Basic Headbulb",
+      "tag": "🗺️ Exploration",
+      "completed": false,
+      "createdAt": 1796264684398
     }
   ],
   "categoryConfig": {
@@ -401,7 +408,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796264635018,
+    "lastModified": 1796264684398,
     "version": 2
   }
 }
