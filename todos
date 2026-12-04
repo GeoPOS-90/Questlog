@@ -343,6 +343,13 @@
       "tag": "🗺️ Exploration",
       "completed": false,
       "createdAt": 1796349459091
+    },
+    {
+      "id": "mx8c3dgsfit0g",
+      "text": "Drain sink",
+      "tag": "🗺️ Exploration",
+      "completed": false,
+      "createdAt": 1796349469420
     }
   ],
   "categoryConfig": {
@@ -422,7 +429,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796349459091,
+    "lastModified": 1796349469420,
     "version": 2
   }
 }
