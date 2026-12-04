@@ -336,6 +336,13 @@
       "tag": "🗺️ Exploration",
       "completed": false,
       "createdAt": 1796264684398
+    },
+    {
+      "id": "mx8c35hv7lop0",
+      "text": "Dishwasher fix",
+      "tag": "🗺️ Exploration",
+      "completed": false,
+      "createdAt": 1796349459091
     }
   ],
   "categoryConfig": {
@@ -415,7 +422,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796265297969,
+    "lastModified": 1796349459091,
     "version": 2
   }
 }
