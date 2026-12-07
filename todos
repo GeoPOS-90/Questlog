@@ -255,7 +255,7 @@
       "id": "mvs46qtodszbg",
       "text": "Stat Track Rifle zero+killcount",
       "tag": "🐉 Boss Battles",
-      "completed": false,
+      "completed": true,
       "createdAt": 1793191948622
     },
     {
@@ -411,7 +411,7 @@
       ],
       "collapsed": {
         "👑 Milestones": false,
-        "🐉 Boss Battles": true
+        "🐉 Boss Battles": false
       }
     },
     "sidequest": {
@@ -429,7 +429,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796655067709,
+    "lastModified": 1796655086665,
     "version": 2
   }
 }
