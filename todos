@@ -348,7 +348,7 @@
       "id": "mx8c3dgsfit0g",
       "text": "Drain sink",
       "tag": "🗺️ Exploration",
-      "completed": false,
+      "completed": true,
       "createdAt": 1796349469420
     }
   ],
@@ -429,7 +429,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796655064950,
+    "lastModified": 1796655067709,
     "version": 2
   }
 }
