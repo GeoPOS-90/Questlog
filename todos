@@ -303,25 +303,11 @@
       "createdAt": 1794924035891
     },
     {
-      "id": "mwp7o4br78cz9",
-      "text": "Computer screw kit and 256satassd",
-      "tag": "🗺️ Exploration",
-      "completed": true,
-      "createdAt": 1795193181927
-    },
-    {
       "id": "mx2ddkhcd9reb",
       "text": "Cad pass aut",
       "tag": "🗺️ Exploration",
       "completed": false,
       "createdAt": 1795988827633
-    },
-    {
-      "id": "mx6xm4x9lon3w",
-      "text": "Sylvania 9005 Basic Headbulb",
-      "tag": "🗺️ Exploration",
-      "completed": true,
-      "createdAt": 1796264684398
     },
     {
       "id": "mx8c3dgsfit0g",
@@ -408,7 +394,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796655113249,
+    "lastModified": 1796655116147,
     "version": 2
   }
 }
