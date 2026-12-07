@@ -345,13 +345,6 @@
       "createdAt": 1796264684398
     },
     {
-      "id": "mx8c35hv7lop0",
-      "text": "Dishwasher fix",
-      "tag": "🗺️ Exploration",
-      "completed": false,
-      "createdAt": 1796349459091
-    },
-    {
       "id": "mx8c3dgsfit0g",
       "text": "Drain sink",
       "tag": "🗺️ Exploration",
@@ -436,7 +429,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796655097445,
+    "lastModified": 1796655103352,
     "version": 2
   }
 }
