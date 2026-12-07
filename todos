@@ -183,6 +183,13 @@
       "tag": "🧹 Cleaning",
       "completed": true,
       "createdAt": 1793378860459
+    },
+    {
+      "id": "mxde7c81apllf",
+      "text": "Hair spray",
+      "tag": "🧴 Personal Care",
+      "completed": false,
+      "createdAt": 1796655344545
     }
   ],
   "misc": [
@@ -394,7 +401,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796655116147,
+    "lastModified": 1796655344545,
     "version": 2
   }
 }
