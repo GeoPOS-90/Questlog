@@ -289,13 +289,6 @@
       "createdAt": 1792668788125
     },
     {
-      "id": "mvnu7r12q09f6",
-      "text": "Sentry bank transfer",
-      "tag": "💎 Collectibles",
-      "completed": true,
-      "createdAt": 1792933334678
-    },
-    {
       "id": "mvs5bl7e7uzs3",
       "text": "Phone plans",
       "tag": "🤝 Favors",
@@ -415,7 +408,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796655108526,
+    "lastModified": 1796655113249,
     "version": 2
   }
 }
