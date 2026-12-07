@@ -282,13 +282,6 @@
   ],
   "sidequest": [
     {
-      "id": "mvirsh15jxags",
-      "text": "Costco credit card payout",
-      "tag": "💎 Collectibles",
-      "completed": true,
-      "createdAt": 1792626931771
-    },
-    {
       "id": "mvjgpllp3lowy",
       "text": "Food scale",
       "tag": "🎯 Challenges",
@@ -422,7 +415,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796655106425,
+    "lastModified": 1796655108526,
     "version": 2
   }
 }
