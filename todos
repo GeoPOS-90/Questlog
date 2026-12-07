@@ -282,13 +282,6 @@
   ],
   "sidequest": [
     {
-      "id": "mvhfzb22820vy",
-      "text": "Annual Enrollement at Work Benefits",
-      "tag": "Fetch",
-      "completed": true,
-      "createdAt": 1792546629050
-    },
-    {
       "id": "mvirsh15jxags",
       "text": "Costco credit card payout",
       "tag": "💎 Collectibles",
@@ -429,7 +422,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796655103352,
+    "lastModified": 1796655106425,
     "version": 2
   }
 }
