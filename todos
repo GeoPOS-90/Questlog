@@ -271,6 +271,13 @@
       "tag": "🐉 Boss Battles",
       "completed": true,
       "createdAt": 1793972591021
+    },
+    {
+      "id": "mxde21k2pku4p",
+      "text": "Update Resume",
+      "tag": "⚔️ Story",
+      "completed": false,
+      "createdAt": 1796655097445
     }
   ],
   "sidequest": [
@@ -429,7 +436,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796655086665,
+    "lastModified": 1796655097445,
     "version": 2
   }
 }
