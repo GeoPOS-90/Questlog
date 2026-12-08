@@ -11,7 +11,7 @@
       "id": "mvhhuzea6qix0",
       "text": "Eggs",
       "tag": "🧀 Dairy",
-      "completed": false,
+      "completed": true,
       "createdAt": 1792549786548
     },
     {
@@ -401,7 +401,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796767925482,
+    "lastModified": 1796768161823,
     "version": 2
   }
 }
