@@ -137,7 +137,7 @@
       "id": "mwsdutigh68jg",
       "text": "Milk",
       "tag": "🧀 Dairy",
-      "completed": true,
+      "completed": false,
       "createdAt": 1795384970729
     },
     {
@@ -408,7 +408,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796737987403,
+    "lastModified": 1796737989419,
     "version": 2
   }
 }
