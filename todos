@@ -116,7 +116,7 @@
       "id": "mwfluofbjbzb5",
       "text": "Salmon",
       "tag": "🥩 Proteins",
-      "completed": true,
+      "completed": false,
       "createdAt": 1794612340775
     },
     {
@@ -408,7 +408,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796737994022,
+    "lastModified": 1796738000462,
     "version": 2
   }
 }
