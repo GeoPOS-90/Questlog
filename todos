@@ -292,6 +292,13 @@
       "tag": "⚔️ Story",
       "completed": false,
       "createdAt": 1796655097445
+    },
+    {
+      "id": "mxetgbemucbdl",
+      "text": "Adjunct professor",
+      "tag": "⚔️ Story",
+      "completed": false,
+      "createdAt": 1796741423808
     }
   ],
   "sidequest": [
@@ -415,7 +422,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796741387491,
+    "lastModified": 1796741423808,
     "version": 2
   }
 }
