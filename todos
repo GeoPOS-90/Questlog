@@ -160,6 +160,13 @@
       "tag": "🥩 Proteins",
       "completed": false,
       "createdAt": 1796223292596
+    },
+    {
+      "id": "mxergc5zdqvv5",
+      "text": "Small yogurt",
+      "tag": "🧀 Dairy",
+      "completed": false,
+      "createdAt": 1796738065561
     }
   ],
   "supplies": [
@@ -408,7 +415,7 @@
     }
   },
   "meta": {
-    "lastModified": 1796738011746,
+    "lastModified": 1796738065562,
     "version": 2
   }
 }
